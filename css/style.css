@@ -1,0 +1,26 @@
+* {
+    font-family: "Consolas", "Courier New", monospace;
+    color: #6AF266;
+    box-sizing: border-box;
+}
+.btn:hover {
+    background-color: #6AF266;
+    transform: scale(1.2);
+    color: white;
+}
+.btn {
+    font-family: "Consolas", "Courier New", monospace;
+    color: #6AF266;
+    font-weight: bold;
+}
+.nav-link[aria-current="page"] {
+    color: white;
+}
+body {
+    background: #04260D;
+    padding: 1rem;
+    border: 8px solid #6AF266; 
+}
+h1 {
+    padding: 1rem;
+}
